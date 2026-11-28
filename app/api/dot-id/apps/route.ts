@@ -9,6 +9,7 @@ const ALLOWED_ORIGINS = new Set([
   'https://drivepool-3s9r.onrender.com',
   'https://labelshorting.netlify.app',
   'https://dot-seller.vercel.app',
+  'https://dot-notes.vercel.app',
   'https://listing-studio.gonesharma033.workers.dev',
   'https://dotworkspace.vercel.app',
 ]);
@@ -19,6 +20,7 @@ const KNOWN_APPS = new Set([
   'gather',
   'label-sorter',
   'dot-seller',
+  'dot-notes',
   'listing-studio',
 ]);
 
