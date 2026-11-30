@@ -10,6 +10,8 @@ const ALLOWED_ORIGINS = new Set([
   'https://drivepool-3s9r.onrender.com',
   'https://labelshorting.netlify.app',
   'https://dot-seller.vercel.app',
+  'https://dot-ledger.vercel.app',
+  'https://ledger-dot.vercel.app',
   'https://dot-notes-ten.vercel.app',
   'https://dot-notes.vercel.app',
   'https://dot-notes.vercel.app',
