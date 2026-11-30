@@ -15,6 +15,7 @@ const ALLOWED_ORIGINS = new Set([
   'https://dot-seller.vercel.app',
   'https://dot-ledger.vercel.app',
   'https://ledger-dot.vercel.app',
+  'https://ledger-seven-dun.vercel.app',
   'https://dot-notes-ten.vercel.app',
   'https://dot-notes.vercel.app',
   'http://129.121.127.182:8080',
