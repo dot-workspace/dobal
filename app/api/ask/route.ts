@@ -17,6 +17,7 @@ const ALLOWED_ORIGINS = new Set([
   'https://dot-notes.vercel.app',
   'http://129.121.127.182:8080',
   'https://evolve-dot.vercel.app',
+  'https://dot-evolve.vercel.app',
   'https://dot-notes.vercel.app',
   'https://listing-studio.gonesharma033.workers.dev',
   'https://dotworkspace.vercel.app',
